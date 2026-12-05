@@ -23,11 +23,11 @@ The Free plan allows one custom connector, so this one fits.
 * You say what you want to practice: a topic (parking lot, rate limiter), a company (Amazon, Uber) or a level (SDE-1, SDE-2, Senior).
 * Claude suggests 2–3 matching questions and you pick one.
 * It runs the interview like a real round. You ask clarifying questions, then work through requirements, class design, code and design patterns. It only gives hints if you ask or get stuck.
-* At the end you get a scorecard with a score from 1 to 4 for each area, the top things to improve, and a comparison with the reference solution.
+* At the end claude will tell you how you did, the top things to improve, and a comparison with the reference solution.
+
+---
 
 
-**Why Claude first?**
+**comin soon ...**
 
-A mock interview is mostly a conversation, so the AI has to be good at talking with you. It needs to ask follow-up questions, push back when your design has gaps, and not give away the answer too early. In my experience, Claude's models do this better than ChatGPT's models right now, so I started with Claude. I plan to add ChatGPT and Gemini later.
-
-It's still early, so I'd really like your feedback. Tell me what felt realistic, what felt off, and which questions you'd like added.
+ChatGPT and Gemini.
