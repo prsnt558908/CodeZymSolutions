@@ -30,6 +30,9 @@ ANS: A vast majority of candidates fail because they are not able to present the
 
 ANS: Yes depending on the interviewer you can either get a pure LLD question like design a parking lot, design food ordering system or you can get a DSA based design question like above. I know you hate this extra prep, but that's what it is. Companies ask these and so you need to prepare for both types. Silver lining is that you already prepared for DSA based design questions while preparing for DS & Algo rounds.
 
+---
+
+
 > PS: You can ask me any low level design related questions on [r/LowLevelDesign](https://www.reddit.com/r/LowLevelDesign/)
 >
 > I also take LLD mock interviews. https://topmate.io/prashant_priyadarshi
